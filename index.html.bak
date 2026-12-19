@@ -697,14 +697,15 @@
     <div class="subheading mb-3">Hamilton Empathetic Nexus (HEN) – Community Events</div>
 
     <p>
-      Served as the primary photographer for community events, supporting event planning,
-      coordination, and live coverage. Responsible for capturing key moments, managing on-site
-      photography, and collaborating with organisers to deliver visual content for community
-      engagement and promotion. Recognised with a Certificate of Appreciation for creativity,
-      teamwork, and contribution to the success of the event.
+     Served as a volunteer photographer and event support contributor for community events in Hamilton. 
+	 Responsible for capturing key moments, providing on-site photography and videography, and 
+	 collaborating with event organisers to deliver visual content for community engagement and promotion. 
+	 Recognised for professionalism, behind-the-scenes contributions, creativity and commitment to making 
+	 community events successful.
     </p>
 
-    <p class="mb-2"><strong>Certificate of Appreciation</strong></p>
+    <!-- Certificate of Appreciation -->
+	<p class="mb-2"><strong>Certificate of Appreciation</strong></p>
 	<div class="volunteer-cert-thumb">
 	<a href="img/volunteer/HEN-certificate.jpg"
      target="_blank"
@@ -722,6 +723,39 @@
 	<div class="resume-date text-md-right">
     <span class="text-primary">Nov 2025</span>
 	</div>
+	</div>
+	
+	<!-- Certificate of Recognition -->
+	<hr class="my-4">
+
+	<p class="mb-2">
+    <strong>Certificate of Recognition – Photography &amp; Videography</strong>
+	</p>
+
+	<p class="mb-3">
+    Awarded by the <strong>New Zealand Empathetic Trust (N.E.T.)</strong>
+    in recognition of photography and videography contributions to a
+    community event held in Hamilton in December 2025. Recognised for
+    professionalism, behind-the-scenes effort and commitment to making
+    community events a meaningful success.
+	</p>
+
+	<div class="volunteer-cert-thumb">
+    <a href="img/volunteer/HEN-certificate-recognition.jpg"
+       target="_blank"
+       rel="noopener">
+        <img src="img/volunteer/HEN-certificate-recognition.jpg"
+             class="img-fluid img-thumbnail"
+             alt="Certificate of Recognition – Photography and Videography">
+    </a>
+
+    <p class="text-muted mt-2" style="font-size: 0.9rem;">
+        Click the certificate to view the full-size image.
+    </p>
+	</div>
+	
+	<div class="resume-date text-md-right">
+    <span class="text-primary">Dec 2026</span>
 	</div>
 
 </div>
